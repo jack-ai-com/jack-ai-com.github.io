@@ -1,0 +1,19 @@
+title: Jack 的實測筆記
+description: AI Agent、程式交易、神秘學 — 只寫實測過的，不寫沒驗證的。
+baseurl: ""
+url: "https://jack-ai-com.github.io"
+author: Jack
+language: zh-TW
+theme: minima
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+markdown: kramdown
+permalink: /:categories/:year/:month/:day/:title/
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: post
+      lang: zh-TW
