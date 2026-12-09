@@ -18,7 +18,7 @@ categories: [ai-agent, openclaw]
 
 ## 第一個發現：沒有 enable
 
-我照網上寫的跑 `openclaw skills enable summarize`，Bella 回沒有這個指令。
+我照網上寫的跑 `openclaw skills enable summarize`，OpenClaw 回沒有這個指令。
 
 `openclaw skills --help` 在 2026.12.4 只有 check、info、install、library、list、search、update、verify，沒有 enable，也沒有 disable。
 
