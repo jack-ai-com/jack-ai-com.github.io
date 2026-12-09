@@ -1,19 +1,127 @@
+# Chirpy 7.6 — Jack 的實測筆記
+# 原本 Minima 換成 Chirpy，2026-12-09
+# 注意：Chirpy 不在 GitHub Pages 內建主題白名單，要用 GitHub Actions 建置
+# Settings → Pages → Source 要改成 GitHub Actions
+
+theme: jekyll-theme-chirpy
+
+lang: zh-TW
+timezone: Asia/Taipei
+
 title: Jack 的實測筆記
-description: AI Agent、程式交易、神秘學 — 只寫實測過的，不寫沒驗證的。
-baseurl: ""
+tagline: AI Agent、程式交易、神秘學 — 只寫實測過的，不寫沒驗證的。
+description: >-
+  AI Agent、程式交易、神秘學 — 只寫實測過的，不寫沒驗證的。
+
 url: "https://jack-ai-com.github.io"
-author: Jack
-language: zh-TW
-theme: minima
-plugins:
-  - jekyll-feed
-  - jekyll-seo-tag
-markdown: kramdown
-permalink: /:categories/:year/:month/:day/:title/
+
+github:
+  username: jack-ai-com
+
+social:
+  name: Jack
+  links:
+    - https://github.com/jack-ai-com
+
+theme_mode:
+
+cdn:
+
+avatar:
+
+social_preview_image:
+
+toc: true
+
+actions:
+  edit_post:
+    enabled: false
+    url: ""
+    static_url: false
+
+comments:
+  provider:
+
+assets:
+  self_host:
+    enabled:
+    env:
+
+pwa:
+  enabled: true
+  cache:
+    enabled: true
+    deny_paths:
+
+paginate: 10
+
+baseurl: ""
+
+kramdown:
+  footnote_backlink: "&#8617;&#xfe0e;"
+  syntax_highlighter: rouge
+  syntax_highlighter_opts:
+    css_class: highlight
+    span:
+      line_numbers: false
+    block:
+      line_numbers: true
+      start_line: 1
+
+collections:
+  tabs:
+    output: true
+    sort_by: order
+
 defaults:
   - scope:
       path: ""
       type: posts
     values:
       layout: post
-      lang: zh-TW
+      comments: false
+      toc: true
+      # 保留原本的網址格式，舊文章連結不會斷
+      permalink: /:categories/:year/:month/:day/:title/
+  - scope:
+      path: _drafts
+    values:
+      comments: false
+  - scope:
+      path: ""
+      type: tabs
+    values:
+      layout: page
+      permalink: /:title/
+
+sass:
+  style: compressed
+
+compress_html:
+  clippings: all
+  comments: all
+  endings: all
+  profile: false
+  blanklines: false
+  ignore:
+    envs: [development]
+
+exclude:
+  - "*.gem"
+  - "*.gemspec"
+  - docs
+  - tools
+  - README.md
+  - LICENSE
+  - purgecss.js
+  - "*.config.js"
+  - "package*.json"
+
+jekyll-archives:
+  enabled: [categories, tags]
+  layouts:
+    category: category
+    tag: tag
+  permalinks:
+    tag: /tags/:name/
+    category: /categories/:name/
