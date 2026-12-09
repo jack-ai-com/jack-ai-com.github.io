@@ -5,7 +5,7 @@ date: 2026-12-09
 categories: [ai-agent, openclaw]
 ---
 
-實測環境：openclaw-jack，Ubuntu，OpenClaw 2026.12.4，Node v24.23.0，2026-12-09。
+實測環境：Ubuntu，OpenClaw 2026.12.4，Node v24.23.0，2026-12-09。
 
 ## 結論先說
 
@@ -82,4 +82,4 @@ openclaw config set skills.entries.oracle.enabled true
 
 ---
 
-*本文數字皆來自 2026-12-09 在 openclaw-jack 上實際執行的指令輸出，量不到的就明寫量不到。*
+*本文數字皆來自 2026-12-09 在 Ubuntu 主機上實際執行的指令輸出，量不到的就明寫量不到。*
