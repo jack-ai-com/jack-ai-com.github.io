@@ -25,6 +25,10 @@ social:
 
 theme_mode: dark
 
+analytics:
+  google:
+    id: G-VB7PDYSB2G
+
 cdn:
 
 avatar:
