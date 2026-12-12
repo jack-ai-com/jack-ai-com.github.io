@@ -20,18 +20,18 @@ mermaid: true
 ```mermaid
 flowchart TB
   host["同一台 Windows / Linux / macOS 主機<br/>安裝 OpenClaw CLI"]
-  subgraph default["Profile: default — Gateway A"]
+  subgraph prof_default["Profile: default — Gateway A"]
     d_main["Agent: main<br/>日常助理"]
     d_coding["Agent: coding<br/>程式開發"]
     d_erp["Agent: erp<br/>ERP 顧問"]
   end
-  subgraph trader["Profile: trader — Gateway B"]
+  subgraph prof_trader["Profile: trader — Gateway B"]
     t_main["Agent: main<br/>交易協調"]
     t_analyst["Agent: analyst<br/>行情分析"]
     t_risk["Agent: risk<br/>風險檢查"]
   end
-  host --> default
-  host --> trader
+  host --> prof_default
+  host --> prof_trader
 ```
 
 示意架構：兩個 Profile、六個 Agent。每個 Profile 有自己的設定與狀態；同一 Profile 中可配置多個 Agent。
