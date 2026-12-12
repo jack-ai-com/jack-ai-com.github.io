@@ -2,6 +2,7 @@
 title: "Profile 跟 Agent 到底差在哪？一台機器、三層架構"
 date: 2026-12-10
 categories: [ai-agent, openclaw]
+mermaid: true
 ---
 
 實測環境：Ubuntu，OpenClaw 2026.12.4，Node v24.23.0，2026-12-10
